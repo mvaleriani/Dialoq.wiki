@@ -7,7 +7,7 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 ### 2. New account creation, login, and guest/demo login
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
-+ Users can't use certain features without logging in (creating chirps & likes)
++ Users can't use certain features without logging in (sending messages & joining servers)
 
 ### 3. Live Chat
 
