@@ -8,3 +8,11 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users can't use certain features without logging in (creating chirps & likes)
+
+### 3. Live Chat
+
+### 4. Custom Servers
+
+### 5. Direct Messaging
+
+### 6. Custom Groups Within Servers
