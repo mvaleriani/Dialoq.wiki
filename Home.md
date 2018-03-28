@@ -5,3 +5,5 @@ Welcome to the Dialoq wiki!
 + [MVP List](https://github.com/mvaleriani/Dialoq/wiki/mvp-list)
 
 + [Component Hierarchy with Wireframes](https://github.com/mvaleriani/Dialoq/wiki/component-hierarchy)
+
++ [Sample State](https://github.com/mvaleriani/Dialoq/wiki/sample-state)
