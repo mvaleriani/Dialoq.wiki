@@ -1,3 +1,3 @@
 # React Component Hierarchy with Wireframes
 
-![Dialoq Component Tree](https://photos.app.goo.gl/KZlcrMvDKNTWMHGt2)
+![Dialoq Component Tree](https://i.imgur.com/CTmGJlH.png)
