@@ -20,6 +20,14 @@
 |  friend_id       |  integer      |         |
 
 
+## user_blocks
+| column name      | data type     | details |
+| -------------    |:-------------:| -----:  |
+|  id              |  integer      |         |
+|  user_id         |  integer      |         |
+|  blocked_user_id |  integer      |         |
+
+
 ## servers
 | column name      | data type     | details |
 | -------------    |:-------------:| -----:  |
