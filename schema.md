@@ -36,7 +36,7 @@
 |  admin_id        |  integer      |         |
 |  icon_url        |  string       |         |
 |  searchable      |  boolean      |         |
-
+|  dm status       |  boolean      |         |
 
 ## server_memberships
 | column name      | data type     | details |
@@ -61,10 +61,10 @@
 |  name            |  string       |                     |
 |  chategory_id    |  integer      | limit 1, allow null |
 |  pinned_id       |  integer      |                     |
-|  private_status  |  boolean      |                     |
+|  server_id       |  integer      |                     |
 
 
-## dm_memberships
+## dm_room_memberships
 | column name      | data type     | details |
 | -------------    |:-------------:| -----:  |
 |  id              |  integer      |         |
@@ -79,5 +79,5 @@
 |  body            |  text         |         |
 |  user_id         |  integer      |         |
 |  room_id         |  integer      |         |
-
+|  timestamp       |  string       |         |
 
