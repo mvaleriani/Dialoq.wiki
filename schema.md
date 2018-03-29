@@ -4,8 +4,8 @@
 
 | column name      | data type     | details |
 | -------------    |:-------------:| -----:  |
-|  id              |               |         |
-|  username        |               |         |
-|  email           |               |         |
-|  password_digest |               |         |
-|  session_token   |               |         |
+|  id              |  integer      |         |
+|  username        |  string       |         |
+|  email           |  string       |         |
+|  password_digest |  string       |         |
+|  session_token   |  string       |         |
