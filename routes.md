@@ -4,18 +4,11 @@
 ## API Endpoints
 
 ### `users`
+* `GET /api/users` - get all members of a server (given that the current user is also a member of that server)
 * `POST /api/users` - sign up
 
-
-### `messages`
-* `GET /api/messages` - returns the next 20 messages of a given room
-* `POST /api/messages` - creates a message within a given room
-
-### `frienships`
-* `POST /api/friendships` - add a new friend
-* `DELETE /api/friendships` - delete a friend
-
 ### `server memberships`
+* `GET /api/server_memberships` - gets the current users servers
 * `POST /api/server_memberships` - join a server
 * `DELETE /api/server_memberships` - leave a server
 
@@ -26,3 +19,11 @@
 ### `rooms`
 * `POST /api/rooms` - create a new room
 * `DELETE /api/rooms` - delete an owned room
+
+### `messages`
+* `GET /api/messages` - returns the next 20 messages of a given room (given that the current user is also a member of that server)
+* `POST /api/messages` - creates a message within a given room (given that the current user is also a member of that server)
+
+### `frienships`
+* `POST /api/friendships` - add a new friend
+* `DELETE /api/friendships` - delete a friend
