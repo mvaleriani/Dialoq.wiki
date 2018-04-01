@@ -89,7 +89,7 @@
        ui: {
           loading: true/false,
           UserIndexColumn: true/false,
-          ChatHeader: "dms"/"server",
+          ChatHeader: "dms"/"dm"/"server",
        },
        errors: {
           login: ["Incorrect username/password combination"],
