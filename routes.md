@@ -4,7 +4,6 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information for a given Server
 * `POST /api/users` - sign up
 
 ### `messages`
