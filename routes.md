@@ -32,5 +32,10 @@
 * `POST /api/messages` - creates a message within a given room (given that the current user is also a member of that server)
 
 ### `frienships`
-* `POST /api/friendships` - add a new friend
-* `DELETE /api/friendships` - delete a friend
+* `POST /api/friendships` - adds a new friend 
+* `DELETE /api/friendships` - deletes a friend
+
+### `dm_room_memberships`
+* `GET /api/dm_room_memberships` - gets the current user's direct messaging rooms
+* `POST /api/dm_room_memberships` - adds a new dm_room_membership
+* `DELETE /api/dm_room_membership/:id` - deletes a dm_room_membership
