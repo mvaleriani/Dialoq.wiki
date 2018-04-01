@@ -99,7 +99,6 @@
        session: {
           id: 18,
           username: "michaelmichaelmotorcycle",
-          serverList: [1, 2],
           friend_ids: [17, 42, 60],
           image_url: "https://78.media.tumblr.com/d0fc1717c1987a20a33df7a56550c8ad/tumblr_nulba8D6oD1ufeyv7o1_1280.png",
           online_status: "online"
