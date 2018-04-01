@@ -15,6 +15,6 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 
 ### 5. Direct Messaging
 
-### 6. Custom Groups Within Servers
+### 6. Custom Groups Within Servers (Chategories/Rooms)
 
 ### 7. Production README
