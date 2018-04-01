@@ -4,4 +4,4 @@
 ![Dialoq Component Tree](https://i.imgur.com/CTmGJlH.png)
 
 ## Main Page
-![Dialoq Main Page Wireframe](https://i.imgur.com/FS0S32R.png)
+![Dialoq Main Page Wireframe](https://i.imgur.com/Dud8fJo.png)
