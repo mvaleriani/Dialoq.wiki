@@ -1,5 +1,10 @@
 # Routes
-
+## Frontend Routes
+* `/`
+* `/login`
+* `/signup`
+* `/server/:server_id` - redirects to the first room within the server
+* `/server/:server_id/:room_name` - shows a specific chatroom with a server
 
 ## API Endpoints
 
