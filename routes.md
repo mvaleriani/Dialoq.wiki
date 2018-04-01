@@ -1,10 +1,12 @@
 # Routes
 ## Frontend Routes
-* `/`
-* `/login`
-* `/signup`
-* `/server/:server_id` - redirects to the first room within the server
-* `/server/:server_id/:room_name` - shows a specific chatroom with a server
+* `/` - splash page
+* `/login` - login form
+* `/signup`- sign up form
+* `/@me` - shows the current user's friends and their online status
+* `/@me/:room_id` - shows the current user's friends
+* `/:server_id` - redirects to the first room within the server
+* `/:server_id/:room_id` - shows a specific chatroom with a server
 
 ## API Endpoints
 
