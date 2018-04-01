@@ -6,6 +6,7 @@
 ### `users`
 * `POST /api/users` - sign up
 
+
 ### `messages`
 * `GET /api/messages` - returns the next 20 messages of a given room
 * `POST /api/messages` - creates a message within a given room
