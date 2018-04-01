@@ -15,5 +15,5 @@
 * `DELETE /api/chirps/:id` - remove a chirp
 
 ### `likes`
-* POST `/api/likes` - like a chirp
-* DELETE `/api/likes` - unlike a chirp
+* `POST /api/likes` - like a chirp
+* `DELETE /api/likes` - unlike a chirp
