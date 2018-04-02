@@ -5,7 +5,7 @@
 * `/@me` - shows the current user's friends and their online status
 * `/@me/:room_id` - shows the current user's friends
 * `/:server_id` - redirects to the first room within the server
-* `/:server_id/:room_id` - shows a specific chatroom with a server
+* `/:server_id/:room_id` - shows a specific chatroom within a server
 
 ## API Endpoints
 
