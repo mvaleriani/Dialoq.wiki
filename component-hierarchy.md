@@ -13,5 +13,6 @@
 ![Server Index Column](https://i.imgur.com/C8Eydd4.png)
 
 ### Room Index Column
+![Room Index Column](https://i.imgur.com/Z1pHM1e.png)
 
 ### Chat Column
