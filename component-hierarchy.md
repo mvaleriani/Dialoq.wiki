@@ -17,3 +17,6 @@
 
 ### Chat Column
 ![Chat Column](https://i.imgur.com/HamEeqv.png)
+
+### Message
+![Message Component](https://i.imgur.com/vAe4yyJ.png)
