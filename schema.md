@@ -1,83 +1,83 @@
 # Database Schema
 
 ## users
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  username        |  string       |         |
-|  email           |  string       |         |
-|  password_digest |  string       |         |
-|  session_token   |  string       |         |
-|  image_url       |  string       |         |
-|  online_status   |  string       |         |
+| column name      | data type     | details                        |
+| -------------    |:-------------:| -----:                         |
+|  id              |  integer      |                                |
+|  username        |  string       |  null: false                   |
+|  email           |  string       |  unique: true                  |
+|  password_digest |  string       |  null: false                   |
+|  session_token   |  string       |  null: false                   |
+|  image_url       |  string       |  (assigned if null)            |
+|  online_status   |  string       |  (limit to "online"/"offline") |
 
 
 ## friendships
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  user_id         |  integer      |         |
-|  friend_id       |  integer      |         |
+| column name      | data type     | details      |
+| -------------    |:-------------:| -----:       |
+|  id              |  integer      |              |
+|  user_id         |  integer      |  null: false |
+|  friend_id       |  integer      |  null: false |
 
 
 ## user_blocks
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  user_id         |  integer      |         |
-|  blocked_user_id |  integer      |         |
+| column name      | data type     | details      |
+| -------------    |:-------------:| -----:       |
+|  id              |  integer      |              |
+|  user_id         |  integer      |  null: false |
+|  blocked_user_id |  integer      |  null: false |
 
 
 ## servers
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  name            |  string       |         |
-|  admin_id        |  integer      |         |
-|  icon_url        |  string       |         |
-|  searchable      |  boolean      |         |
-|  dm status       |  boolean      |         |
+| column name      | data type     | details                   |
+| -------------    |:-------------:| -----:                    |
+|  id              |  integer      |                           |
+|  name            |  string       | null: false, unique: true |
+|  admin_id        |  integer      | null: false               |
+|  icon_url        |  string       | (assigned if null)        |
+|  dm status       |  boolean      | null: false               |
+
 
 ## server_memberships
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  user_id         |  integer      |         |
-|  server_id       |  integer      |         |
+| column name      | data type     | details     |
+| -------------    |:-------------:| -----:      |
+|  id              |  integer      |             |
+|  user_id         |  integer      | null: false |
+|  server_id       |  integer      | null: false |
 
 
 ## chategories
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  name            |  string       |         |
-|  server_id       |  integer      |         |
+| column name      | data type     | details      |
+| -------------    |:-------------:| -----:       |
+|  id              |  integer      |              |
+|  name            |  string       |  null: false |
+|  server_id       |  integer      |  null: false |
 
 
 ## rooms
-| column name      | data type     | details             |
-| -------------    |:-------------:| -----:              |
-|  id              |  integer      |                     |
-|  name            |  string       |                     |
-|  chategory_id    |  integer      | limit 1, allow null |
-|  pinned_id       |  integer      |                     |
-|  server_id       |  integer      |                     |
+| column name      | data type     | details       |
+| -------------    |:-------------:| -----:        |
+|  id              |  integer      |               |
+|  name            |  string       |  null: false  |
+|  chategory_id    |  integer      |               |
+|  pinned_id       |  integer      |  (message_id) |
+|  server_id       |  integer      |  null: false  |
 
 
 ## dm_room_memberships
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  user_id         |  integer      |         |
-|  room_id         |  integer      |         |
+| column name      | data type     | details      |
+| -------------    |:-------------:| -----:       |
+|  id              |  integer      |              |
+|  user_id         |  integer      |  null: false |
+|  room_id         |  integer      |  null: false |
 
 
 ## messages
-| column name      | data type     | details |
-| -------------    |:-------------:| -----:  |
-|  id              |  integer      |         |
-|  body            |  text         |         |
-|  user_id         |  integer      |         |
-|  room_id         |  integer      |         |
-|  timestamp       |  string       |         |
+| column name      | data type     | details      |
+| -------------    |:-------------:| -----:       |
+|  id              |  integer      |              |
+|  body            |  text         |  null: false |
+|  user_id         |  integer      |  null: false |
+|  room_id         |  integer      |  null: false |
+|  timestamp       |  string       |  null: false |
 
