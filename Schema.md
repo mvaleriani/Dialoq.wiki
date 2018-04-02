@@ -1,4 +1,4 @@
-# Database Schema
+# Database Tables
 
 ## users
 | column name      | data type     | details                        |
