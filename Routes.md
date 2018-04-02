@@ -30,7 +30,7 @@
 * `GET /api/servers/:server_id/rooms/:room_id/messages` - returns the next 20 messages of a given room (given that the current user is also a member of that server)
 * `POST /api/servers/:server_id/rooms/:room_id/messages` - creates a message within a given room (given that the current user is also a member of that server)
 
-### `frienships`
+### `friendships`
 * `GET /api/friendships` - gets the current users' friends
 * `POST /api/friendships` - adds a new friendship
 * `DELETE /api/friendships/:friend_id` - deletes a friendship
