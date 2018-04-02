@@ -44,6 +44,7 @@
 |  id              |  integer      |             |
 |  user_id         |  integer      | null: false |
 |  server_id       |  integer      | null: false |
+|  order_index     |  integer      | null: false |
 
 
 ## chategories
