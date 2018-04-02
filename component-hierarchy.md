@@ -16,3 +16,4 @@
 ![Room Index Column](https://i.imgur.com/Z1pHM1e.png)
 
 ### Chat Column
+![Chat Column](https://i.imgur.com/HamEeqv.png)
