@@ -8,3 +8,9 @@
 * Server Index Column
 * Room Index Column
 * Chat Column
+
+## Server Index Column
+
+## Room Index Column
+
+## Chat Column
