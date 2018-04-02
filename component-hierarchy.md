@@ -9,11 +9,11 @@
 * ### Server Index Column
 ![Server Index Column](https://i.imgur.com/C8Eydd4.png)
 
-### Room Index Column
+* ### Room Index Column
 ![Room Index Column](https://i.imgur.com/Z1pHM1e.png)
 
-### Chat Column
+* ### Chat Column
 ![Chat Column](https://i.imgur.com/HamEeqv.png)
 
-### Message
+* ### Message
 ![Message Component](https://i.imgur.com/vAe4yyJ.png)
