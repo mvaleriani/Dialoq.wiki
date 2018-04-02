@@ -10,11 +10,21 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 + Users can't use certain features without logging in (sending messages & joining servers)
 
 ### 3. Live Chat
++ Real-time messaging via websockets
++ Messages show author, timestamp, and body
++ BONUS: multimedia support
 
 ### 4. Custom Servers
++ create servers with custom names, icons
++ users can request to join a server or be invited
++ servers have admins
 
 ### 5. Direct Messaging
++ add/remove friends
++ message friends privately outside of server rooms
 
-### 6. Custom Groups Within Servers (Chategories/Rooms)
+### 6. Custom Groups Within Servers 
++ Servers can have multiple rooms
++ Rooms can be sorted by topic (chategories)
 
 ### 7. Production README
