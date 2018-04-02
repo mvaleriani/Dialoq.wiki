@@ -37,5 +37,5 @@
 
 ### `dm_room_memberships`
 * `GET /api/dm_room_memberships` - gets the current user's direct messaging rooms
-* `POST /api/dm_room_memberships` - adds a new dm_room_membership
+* `POST /api/dm_room_memberships` - creates a new dm_room_membership
 * `DELETE /api/dm_room_membership/:id` - deletes a dm_room_membership
