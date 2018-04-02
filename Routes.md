@@ -1,4 +1,3 @@
-# Routes
 ## Frontend Routes
 * `/` - splash page
 * `/login` - login form
