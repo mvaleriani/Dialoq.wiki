@@ -10,7 +10,6 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - get all members of a server (given that the current user is also a member of that server)
 * `POST /api/users` - sign up
 
 ### `server memberships`
@@ -21,6 +20,7 @@
 ### `servers`
 * `POST /api/servers` - create a new server
 * `DELETE /api/servers/:id` - delete an owned server
+* `GET /api/servers/:id/users` - get all members of a server (given that the current user is also a member of that server)
 
 ### `rooms`
 * `POST /api/servers/:server_id/rooms` - create a new room
