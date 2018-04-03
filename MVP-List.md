@@ -18,7 +18,7 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 + Adequate styling
 + Smooth, bug-free navigation
 + Seeded with info to demonstrate this feature
-+ BONUS: multimedia support
++ BONUS: multimedia support (EMOJIIIIIIIS)
 
 ### 4. Custom Servers
 + Create servers with custom names, icons
