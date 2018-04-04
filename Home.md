@@ -2,7 +2,7 @@ Welcome to the Dialoq wiki!
 
 # Dialoq Design Documents
 
-[Dialoq Live]()
+[Dialoq Live](https://dialoq.herokuapp.com/#/)
 
 + [Component Hierarchy with Wireframes](https://github.com/mvaleriani/Dialoq/wiki/component-hierarchy)
 
