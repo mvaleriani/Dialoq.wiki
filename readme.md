@@ -18,7 +18,7 @@ I built and designed the project over a 10-day period.
 # Live Chat
 The websocket for this project was implemented through Rails Action Cable. Channels are dynamically created via  a key composed of the server and room database ids. Hash values for each may replace this in later builds. On server/room click, Redux updates the channel key and replaces the old socket.
 
-``componentWillReceiveProps(newProps){`
+` componentWillReceiveProps(newProps){`
     `if (newProps.match.params.roomId !== this.props.match.params.roomId) {`
       `this.props.fetchRoomMessages(newProps.match.params.roomId)`
     `}`
@@ -46,4 +46,3 @@ The websocket for this project was implemented through Rails Action Cable. Chann
       `}`
     `});`
   `}`
-```
