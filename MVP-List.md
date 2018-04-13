@@ -23,13 +23,12 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 ### 4. Custom Servers
 + Create servers with custom names, icons
 + Users can join existing servers
-+ Servers have admins
 + Adequate styling
 + Smooth, bug-free navigation
 + Seeded with info to demonstrate this feature
 
 ### 5. Direct Messaging
-+ Add/Remove friends
++ Add friends
 + Message friends privately outside of server rooms
 + Adequate styling
 + Smooth, bug-free navigation
