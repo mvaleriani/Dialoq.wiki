@@ -48,3 +48,6 @@ The websocket for this project was implemented through Rails Action Cable. Chann
       }
 
 ![Live Chat](https://raw.githubusercontent.com/mvaleriani/Dialoq/master/app/assets/chat.gif)
+
+### Account Settings
+Users also have access to an animated menu where they can change their online status and profile icon
