@@ -14,7 +14,7 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 
 ### 3. Live Chat
 + Real-time messaging via websockets
-+ Messages show author, timestamp, and body
++ Messages show author, and body
 + Adequate styling
 + Smooth, bug-free navigation
 + Seeded with info to demonstrate this feature
@@ -22,7 +22,7 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 
 ### 4. Custom Servers
 + Create servers with custom names, icons
-+ Users can request to join a server or be invited
++ Users can join existing servers
 + Servers have admins
 + Adequate styling
 + Smooth, bug-free navigation
@@ -37,7 +37,6 @@ Dialoq, lorem ipsum dolor sit amet, eam deleniti similique ad, mea id fugit elei
 
 ### 6. Custom Groups Within Servers 
 + Servers can have multiple rooms
-+ Rooms can be sorted by topic (chategories)
 + Adequate styling
 + Smooth, bug-free navigation
 + Seeded with info to demonstrate this feature
